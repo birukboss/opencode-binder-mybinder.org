@@ -18,4 +18,4 @@ curl -fsSL https://opencode.ai/v2/install | bash
 opencode pair --remote --yes 
 
 # To show pair password
-# opencode service get password
+opencode service get password
